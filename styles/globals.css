@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-text: #2d2b2c;
+  --color-bg: #ededed;
+  --color-bg-dark: #262626;
+  --color-yellow: #ffbf1a;
+}
+
+body {
+  font-family: var(--font-space-grotesk), sans-serif;
+  background-color: var(--color-bg);
+}
+
+code,
+pre {
+  font-family: var(--font-space-mono), monospace;
+}
+
+/* #262626
+#EDEDED */
